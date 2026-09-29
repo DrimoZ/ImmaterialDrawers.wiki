@@ -1,4 +1,4 @@
-![Immaterial Drawers](https://media.forgecdn.net/attachments/description/1663641/description_ceb6cd3f-d240-45ad-a7ca-fb45c91f9bbd.jpg)
+![Immaterial Drawers](https://media.forgecdn.net/attachments/description/1663641/description_5462394b-d19a-4074-8170-3fecd5ad8bf3.jpg)
 
 **Functional Storage stores items and fluids. Immaterial Drawers stores everything else.**
 
