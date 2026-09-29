@@ -10,6 +10,15 @@ The file is read while the game starts, because the values are attached to Funct
 | `FE_PER_UNIT` | `1000` | FE per unit. With the defaults, 500 × 1,000 = 500,000 FE. |
 | `ENERGY_DIVISOR` | `4` | What every Storage Upgrade multiplier is divided by for energy. Lower means bigger drawers: at 2, four Netherite upgrades give about 32.8 billion FE. |
 
+## Chemical and Source drawers
+
+| Option | Default | What it does |
+|---|---|---|
+| `CHEMICAL_MB_PER_UNIT` | `1000` | mB per unit of a Chemical Drawer. A 1x1 is 32 units, so 32,000 mB unupgraded, like a fluid drawer. Only used with Mekanism. |
+| `SOURCE_PER_UNIT` | `1000` | Source per unit of a Source Drawer, which is 32 units: 32,000 Source unupgraded. Only used with Ars Nouveau. |
+
+Both grow with the Storage Upgrades on Functional Storage's fluid curve.
+
 ## Pushing energy out
 
 | Option | Default | What it does |
@@ -25,6 +34,17 @@ The file is read while the game starts, because the values are attached to Funct
 | `WIRELESS_CHARGER_RANGE` | `8` | Range in blocks, from the drawer. |
 | `WIRELESS_CHARGER_FE_PER_OPERATION` | `1000` | FE handed out per sweep, shared between everyone in range. |
 | `WIRELESS_CHARGER_INTERVAL_TICKS` | `20` | Ticks between sweeps. |
+
+## Turning drawers off
+
+| Option | Default | What it does |
+|---|---|---|
+| `ENERGY_DRAWER_ENABLED` | `true` | The Energy Drawer and its framed version. |
+| `CHEMICAL_DRAWERS_ENABLED` | `true` | All Chemical Drawers. |
+| `SOURCE_DRAWER_ENABLED` | `true` | The Source Drawer and its framed version. |
+| `WIRELESS_CHARGER_ENABLED` | `true` | The Wireless Charger. |
+
+**Off means it can no longer be obtained:** its recipe is removed and it leaves the creative tab. Drawers already placed keep working and keep their contents, so turning something off never breaks a world, and a server and its players do not need the same setting to connect.
 
 ## Functional Storage's own config
 

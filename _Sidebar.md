@@ -2,6 +2,8 @@
 
 **Drawers**
 - [[Energy Drawer]]
+- [[Chemical Drawers]] *(Mekanism)*
+- [[Source Drawer]] *(Ars Nouveau)*
 - [[Framed Drawers]]
 
 **Using them**

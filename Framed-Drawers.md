@@ -1,8 +1,10 @@
-The **Framed Energy Drawer** takes the look of any block, like Functional Storage's framed drawers do.
+Every drawer of this mod has a framed version that takes the look of any block, like Functional Storage's framed drawers do: the **Framed Energy Drawer**, the **Framed Chemical Drawers** (1x1, 1x2, 2x2) and the **Framed Source Drawer**.
 
 ![Framed drawers in a cherry cabinet](https://media.forgecdn.net/attachments/description/1663641/description_b758d909-d3d0-45be-820a-386bfbffde45.jpg)
 
 ## Crafting
+
+The same recipe as the drawer itself, with iron nuggets instead of planks. For the Framed Energy Drawer:
 
 | | | |
 |---|---|---|
@@ -16,8 +18,8 @@ Use Functional Storage's framing recipe, the same as for any framed drawer. In a
 
 1. the block for the **sides**,
 2. the block for the **front**,
-3. the **Framed Energy Drawer**.
+3. the framed drawer.
 
-The result is the same drawer wearing those blocks. It keeps its charge and its upgrades, and the energy cube still shows through the window. JEI shows the recipe.
+The result is the same drawer wearing those blocks. It keeps its contents and its upgrades, and what it holds still shows through the window. JEI shows the recipe.
 
-A Framed Energy Drawer works exactly like an [[Energy Drawer]] in every other way.
+A framed drawer works exactly like its unframed version in every other way.

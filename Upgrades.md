@@ -1,4 +1,4 @@
-Energy Drawers use Functional Storage's own upgrades. There are no new upgrade items to craft, apart from the [Wireless Charger](#wireless-charger).
+Every drawer in this mod uses Functional Storage's own upgrades. There are no new upgrade items to craft, apart from the [Wireless Charger](#wireless-charger).
 
 ## Storage Upgrades
 
@@ -17,6 +17,10 @@ The multipliers come from Functional Storage's config, so a modpack that changes
 The **Max Storage Upgrade** makes the drawer as big as it can count (about 9.2 × 10¹⁸ FE).
 
 An upgrade cannot be taken out of a drawer that would be too full without it.
+
+### Chemical and Source drawers
+
+[[Chemical Drawers]] and the [[Source Drawer]] follow Functional Storage's **fluid** curve, like the fluid drawer next to them: each upgrade multiplies by its multiplier divided by 2 (Copper ×4, Gold ×8, Diamond ×12, Netherite ×16). Four Netherite upgrades take a 32,000 tank to 2,097,152,000.
 
 ## Utility upgrades
 
