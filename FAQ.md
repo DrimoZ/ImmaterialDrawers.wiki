@@ -26,7 +26,7 @@ Yes: every drawer has a switch in the [[Configuration]]. Off removes its recipe 
 Yes, as long as you ship the published jar unmodified.
 
 **Fabric? Other Minecraft versions?**
-No. Functional Storage is NeoForge on 1.21.1, and so is this mod.
+No Fabric: Functional Storage is NeoForge on 1.21.1 and Forge on 1.20.1, and so is this mod. Both versions have the same drawers; the one difference is that on 1.20.1 Ars Nouveau relays do not connect to the [[Source Drawer]].
 
 **What about Botania mana?**
-Planned for when Botania releases for 1.21.1. Suggest anything else in the [issues](https://github.com/DrimoZ/ImmaterialDrawers/issues/new/choose).
+Planned, not yet built. Suggest anything else in the [issues](https://github.com/DrimoZ/ImmaterialDrawers/issues/new/choose).

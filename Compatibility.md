@@ -24,11 +24,11 @@ With Mekanism installed, the [[Chemical Drawers]] appear. They speak Mekanism's 
 
 ## Ars Nouveau
 
-With Ars Nouveau installed, the [[Source Drawer]] appears. Relays, sourcelinks, the Enchanting Apparatus and everything else that uses Source nearby find it the way they find a Source Jar.
+With Ars Nouveau installed, the [[Source Drawer]] appears. Relays (on 1.21.1), sourcelinks, the Enchanting Apparatus and everything else that uses Source nearby find it the way they find a Source Jar.
 
 ## Botania
 
-Botania has no release for Minecraft 1.21.1 yet. A Mana drawer is planned for when it does.
+A Mana drawer is planned. Botania exists for Minecraft 1.20.1 only for now.
 
 ## Probes
 

@@ -38,11 +38,10 @@ The Chemical and Source drawers work the same way, with Mekanism tubes and Ars N
 
 ## Requirements
 
-| | |
-|---|---|
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1+ |
-| Functional Storage | 1.5.7+ |
-| Titanium | 4.0.34+ (Functional Storage needs it too) |
-| Mekanism *(optional)* | 10.7+, for the Chemical Drawers |
-| Ars Nouveau *(optional)* | 5.13+, for the Source Drawer |
+| | 1.21.1 | 1.20.1 |
+|---|---|---|
+| Loader | NeoForge 21.1+ | Forge 47.2+ |
+| Functional Storage | 1.5.7+ | 1.2.14+ |
+| Titanium | 4.0.34+ (Functional Storage needs it too) | 3.8.35+ |
+| Mekanism *(optional)* | 10.7+, for the Chemical Drawers | 10.4, for the Chemical Drawers |
+| Ars Nouveau *(optional)* | 5.13+, for the Source Drawer | 4.12, for the Source Drawer (relays do not connect) |

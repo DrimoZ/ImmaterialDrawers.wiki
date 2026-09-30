@@ -17,7 +17,7 @@ So you can cable one block instead of every drawer.
 The same works for the other drawers, with the tool their mod uses:
 
 - a Mekanism **pressurized tube** on the controller reaches every tank of every [[Chemical Drawers|Chemical Drawer]] linked to it, filling the tank that already holds that chemical first;
-- an Ars Nouveau **relay** linked to the controller sends Source into, or takes it out of, every linked [[Source Drawer]].
+- an Ars Nouveau **relay** linked to the controller sends Source into, or takes it out of, every linked [[Source Drawer]] (1.21.1 only).
 
 ## The total
 
